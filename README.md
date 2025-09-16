@@ -32,7 +32,8 @@ _____________________________
 
 5) Run the bot:
     python MusicBot.py
-
+___________________________
+___________________________
 **🎵 Available Commands**  -- sorry, The chatting of the bot in arabic
                                 sorry for foreigns :(
 
@@ -48,7 +49,8 @@ _____________________________
 
 !leave → "Bot leaves the voice channel."
 
-
+__________________________________
+__________________________________
 **🐞 Common Issues & Fixes**
 
 1) pip not recognized → Use python -m pip install ... instead of pip install ....
@@ -67,6 +69,7 @@ _____________________________
 6) ffmpeg not recognized → Add:
     C:\ffmpeg\bin
     *to the User or System PATH environment variable.*
-
+________________________________
+________________________________
 *** Developed by Anas Essam ***
 *** Thank you :) !! ***
